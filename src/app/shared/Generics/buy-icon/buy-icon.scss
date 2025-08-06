@@ -1,0 +1,33 @@
+.buyIcon{
+    display: block;
+    position: relative;
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+}
+
+.buyIcon::after{
+    
+    content: "";
+    display: block;
+    background-image: url(/assets/product/buyIcon.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+    position: absolute;
+    width: 30px;
+    height: 30px;
+
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+}
+
+//   content: "";
+//   display: block;
+//   background-image: url(/assets/product/buyIcon.png);
+//   background-repeat: no-repeat;
+//   background-size: contain; // ou cover, se preferir
+//   position: absolute;
+//   width: 30px;
+//   height: 30px;

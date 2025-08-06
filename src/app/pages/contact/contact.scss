@@ -1,0 +1,27 @@
+@use 'variables' as *;
+
+
+main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+
+    @media screen and (min-width:768px){
+        margin-top: 6.4rem;
+        
+    }
+    @media screen and (min-width:1440px){
+           
+    }
+}
+
+::ng-deep app-bottom-content{
+    display: none;
+    background-color: $semi-white;
+}
+
+
+::ng-deep app-footer .container{
+    margin: 0!important;
+}

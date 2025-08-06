@@ -1,0 +1,27 @@
+@if(screen.isMobile()){
+    <div class="container" [style.background-image]="'url('+bgImgUrl[0]+')'" >
+        <div class="container-txt">
+            <h2>Discover your <br>perfect sound</h2>
+            <p>Looking for premium audio gear? Explore our exclusive collection of headphones, earphones, and speakers—designed to deliver the ultimate listening experience.</p>
+        </div>
+        <app-button className="rounded btn2-2-default font-btn2-MM">Get in Touch</app-button>
+    </div>
+}@else if(screen.isTablet()){
+    <div class="container" [style.background-image]="'url('+bgImgUrl[1]+')'" >
+        <div class="container-txt">
+            <h2>Discover your <br>perfect sound</h2>
+            <p>Looking for premium audio gear? Explore our exclusive collection of headphones, earphones, and speakers—designed to deliver the ultimate listening experience.</p>
+        </div>
+        <app-button className="rounded btn2-2-default font-btn2-MM" >Get in Touch</app-button>
+    </div>
+}@else {
+    <div class="container" [style.background-image]="'url('+bgImgUrl[2]+')'" >
+        <div class="container-txt">
+            <h2>Discover your <br>perfect sound</h2>
+            <p>Looking for premium audio gear? Explore our exclusive collection of headphones, earphones, and speakers—designed to deliver the ultimate listening experience.</p>
+        </div>
+        <app-button className="rounded btn2-2-default font-btn2-MM" >Get in Touch</app-button>
+    </div>
+}
+
+

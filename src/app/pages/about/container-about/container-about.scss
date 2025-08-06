@@ -1,0 +1,71 @@
+@use 'variables' as *;
+
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 37.5rem;
+
+    border-radius: 10px;
+
+    @media screen and (min-width:768px){
+        width: 69rem;
+    }
+    @media screen and (min-width:1440px){
+        width: 111.1rem;
+        
+        flex-direction: row!important;
+    }
+
+}
+
+.container-txt{
+    border-radius: 10px;
+    
+    
+    padding: 8rem 2.4rem;
+    gap: 2.4rem;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    @media screen and (min-width:768px){
+        padding: 6.8rem 2.4rem;
+    }
+    @media screen and (min-width:1440px){
+        padding: 15.6rem 9.6rem;
+        height: 64rem;
+        max-width: 63.5rem;
+    }
+
+    h2{
+        
+        font-family: 'Jost', sans-serif;
+        font-weight: 500;            
+        font-size: 32px;
+        line-height: 36px;
+        letter-spacing: 0px;
+        color: #E7816B;
+        
+        @media screen and (min-width:768px){
+            
+        }
+    }
+    p{
+        text-align: center;
+        font-family: 'Jost', sans-serif;
+        font-weight: 400;           
+        font-size: 15px;
+        line-height: 25px;
+        letter-spacing: 0px;
+        color: #333136;
+    }
+}
+
+
+.reverse {
+  @media screen and (min-width: 1440px) {
+    flex-direction: row-reverse !important;
+  }
+}

@@ -1,0 +1,16 @@
+@if(inputInfo.type !== 'radio'){
+        <div class="container-input">
+                
+                        <label [for]="inputInfo.id">{{inputInfo.label}}</label>
+                        <input [type]="inputInfo.type" [id]="inputInfo.id" [placeholder]="inputInfo.placeholder" required [name]="inputInfo.name">
+                
+        </div>
+}
+@else {
+        <div class="container-radio">
+                <input [type]="inputInfo.type" [id]="inputInfo.id" [placeholder]="inputInfo.placeholder" required [name]="inputInfo.name">
+                <span class="custom-radio"></span>
+                <label [for]="inputInfo.id">{{inputInfo.label}}</label>
+        </div>
+}
+

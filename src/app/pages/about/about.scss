@@ -1,0 +1,40 @@
+@use 'variables' as *;
+
+
+main{
+    margin-top: 7rem;
+    position: relative;
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+
+    gap: 12rem;
+
+    @media screen and (min-width:1440px){
+        gap: 16rem;
+    }
+
+}
+
+::ng-deep app-bottom-content{
+    display: none;
+    background-color: $semi-white;
+}
+
+
+
+::ng-deep app-footer .container{
+    margin: 0!important;
+    padding-top: 31rem!important;
+
+    @media screen and (min-width:768px){
+        padding-top: 10rem!important;
+        margin-top:  25rem!important;
+    }
+}
+::ng-deep app-locations .container{
+    margin: 0!important;
+}

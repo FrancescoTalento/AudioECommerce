@@ -1,0 +1,17 @@
+<main>
+    @if(detailedProduct !== undefined){
+        <app-product-detailed-card [productInfo]="detailedProduct"/>
+    }
+    <div class="container-uMayAlsoLike">
+        <h2>You May Also Like</h2>
+        <div class="container-simplifiedProduct">
+            @for (item of simplifiedProducts; track item.id) {
+                <app-simplified-product [simplifiedProduct]="item"/>
+            }
+        </div>
+    </div>
+</main>
+
+<div class="container-categories">
+    <app-products-category/>
+</div>

@@ -1,0 +1,137 @@
+@use 'variables' as *;
+
+
+.container.reverse {
+  flex-direction: column-reverse !important;
+  justify-content: flex-end !important;
+
+  .container-txt {
+    h2 {
+      @media screen and (min-width:768px) {
+        text-align: center;
+      }
+    }
+
+    p {
+      @media screen and (min-width:768px) {
+        text-align: center;
+      }
+    }
+  }
+  @media screen and (min-width:1440px) {
+      justify-content: flex-start !important;    
+  }
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+
+    background-repeat: no-repeat;
+    background-size: contain;
+
+    width: 37.5rem;
+    height: 76.4rem;
+
+    border-radius: 10px;
+
+    
+    @media screen and (min-width:768px){
+        width: 69rem;
+        height: 71.1rem;
+        background-size: contain;
+        
+        
+    }
+    @media screen and (min-width:1440px){
+        width: 111.1rem;
+        height: 48rem;
+        
+        flex-direction: row;
+        align-items: flex-start;
+        justify-content: flex-start;
+    }
+    
+    &.reverse {
+        flex-direction: column-reverse;
+        justify-content: flex-end;
+
+    .container-txt {
+      h2,
+      p {
+        @media screen and (min-width: 768px) {
+          text-align: center;
+        }
+      }
+    }
+
+    @media screen and (min-width: 1440px) {
+      justify-content: flex-start;
+      
+    }
+  }
+
+
+    .container-txt{
+        padding-top: 7.1rem;
+        width: 32.7rem;
+
+        display: flex;
+        flex-direction: column;
+        gap: 2.4rem;
+        text-align: center;
+
+        @media screen and (min-width:768px){
+            width: 57.3rem;
+            gap: 3.2rem;
+        }
+        @media screen and (min-width:1440px){
+            width: 54rem;
+            padding-top: 13.5rem;
+            margin-left: 9.5rem;
+        }
+
+        h2{
+            font-family: 'Jost', sans-serif;
+            font-weight: 500;           
+            font-size: 32px;
+            line-height: 36px;
+            letter-spacing: 0px;
+            color:$full-white;
+
+            @media screen and (min-width:768px){
+                font-size: 48px;
+                line-height: 48px;
+                text-align: left;
+            }
+
+
+        }
+        p{
+            font-family: 'Jost', sans-serif;
+            font-weight: 400; 
+            font-size: 15px;
+            line-height: 25px;
+            letter-spacing: 0px;
+            color:$full-white;
+
+            @media screen and (min-width:768px){
+                font-size: 1.6rem;
+                text-align: left;
+            }
+            @media screen and (min-width:1440px){
+                line-height: 2.6rem;
+                max-width: 44.5rem;
+            }
+        }
+    }
+}
+
+
+ng-content{
+    img{
+            
+    }
+}

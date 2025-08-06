@@ -1,0 +1,8 @@
+<div class="container">
+    <h2>{{container.containerName}}</h2>
+    <div class="container-inputs">
+        @for (input of container.inputs; track input.label) {
+            <app-input-component [inputInfo]="input"/>
+        }
+    </div>
+</div>

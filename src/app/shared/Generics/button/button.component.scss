@@ -1,0 +1,169 @@
+  @use 'variables' as *;
+
+  .font-btn-SB {
+    font-size: 13px;
+    font-weight: 700;
+    line-height: normal;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+  .font-btn2-MM {
+    font-size: 15px;
+    font-weight: 500;
+    line-height: normal;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+
+
+  .btn1-default {
+    background-color: $dark-orange;
+    color: $full-white;
+    width: 16rem;
+    height: 4.8rem;
+    border-radius: 0px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    
+    a{
+      text-decoration: none;
+      color: $full-white;
+    }
+
+    &:hover {
+      background-color: $light-orange;
+      color: $full-white;
+      a{
+        color: $full-white!important;
+      }
+    }
+  }
+
+
+  .btn2-default {
+    background-color:$full-white;
+    color: $full-black;
+    width: 16rem;
+    height: 4.8rem;
+    border-radius: 0px;
+    border: 1px solid $full-black;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    a{
+      text-decoration: none;
+      color: $full-black;
+    }
+    &:hover {
+      background-color: $full-black;
+      color: $full-white;
+      a{
+        color: $full-white;
+      }
+    }
+  }
+
+  .btn2-2-default {
+    background-color:$full-white;
+    color: $full-black;
+    width: 16rem;
+    height: 4.8rem;
+    border-radius: 0px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    a{
+      text-decoration: none;
+      color: $full-black;
+    }
+    &:hover {
+      background-color: $hover-red;
+      color: $full-white;
+      a{
+        color: $full-white;
+      }
+    }
+  }
+
+  .btn3-default{
+    background-color:$full-black;
+    color: $full-white;
+    width: 16rem;
+    height: 4.8rem;
+    border-radius: 0px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    a{
+      text-decoration: none;
+      color: $full-black;
+    }
+    &:hover {
+      background-color: $gray;
+      color: $full-white;
+      a{
+        color: $full-white;
+      }
+    }
+  }
+  .btn4-default {
+    background-color: $red;
+    color: $full-white;
+    width: 16rem;
+    height: 4.8rem;
+    border-radius: 0px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    a{
+      text-decoration: none;
+      color: $full-white;
+    }
+    &:hover {
+      background-color: $hover-red;
+      color: $full-white;
+      a{
+        color: $full-white;
+      }
+    }
+  }
+
+
+  .full-width {
+    width: 100%;
+  }
+
+  .rounded {
+    border-radius: 8px;
+  }
+  .opacity{
+    opacity: 1;
+  }
+
+  .transparent{
+    background-color: transparent;
+  }
+  .sizeG{
+    height: 5.6rem;
+  }
+

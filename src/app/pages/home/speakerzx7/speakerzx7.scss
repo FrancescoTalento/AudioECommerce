@@ -1,0 +1,70 @@
+@use 'variables' as *;
+
+.container{
+    margin: auto;
+    
+    background-image: url("/assets/home/mbzx7.png");
+    background-repeat: no-repeat;
+    background-position: center;
+
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+    justify-content: center;
+    border-radius: 10px;
+    
+    height: 32rem;
+    max-width: 32.7rem;
+    @media screen and (min-width:768px){
+        background-image: url("/assets/home/tabletzx7.png");
+        // max-height: 32rem;
+        max-width: 69rem;
+    }
+    @media screen and (min-width:1440px)
+    {
+        background-image: url("/assets/home/desktopzx7.png");
+        // max-height: 32rem;
+        max-width: 110rem;
+    }
+
+    h2{
+        
+        font-weight: 700; /* Bold */
+        font-size: 28px;
+        line-height: normal; /* ou você pode ajustar se quiser um valor fixo */
+        letter-spacing: 2px;
+        color: $full-black;
+        opacity: 1;
+        text-align: left;
+        margin-bottom: 3.2rem;
+        
+    }
+
+    div{
+        margin-left: 2.4rem;
+        @media screen and (min-width:768px)
+        {
+            margin-left: 6.2rem;            
+        }
+        @media screen and (min-width:1440px)
+        {
+            margin-left: 9.5rem;
+        }
+    }
+
+    
+}
+
+
+::ng-deep app-button{
+      a{
+        color: $full-black;
+        text-decoration: none;
+    }
+    &:hover{
+        a{
+            color: $full-white;
+            text-decoration: none;
+        }
+    }
+}

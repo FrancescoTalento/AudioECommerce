@@ -1,0 +1,17 @@
+<div class="container">
+    <div class="container-img">
+        @if(screen.isMobile()){
+            <img src="/assets/home/mbearphone.png" alt="">
+        }@else if(screen.isTablet()){
+            <img src="/assets/home/tabletearphone.png" alt="">
+        }@else {
+            <img src="/assets/home/desktopearphone.png" alt="">
+        }
+    </div>
+    <div class="container-txt">
+        <h2>YX1 EARPHONES</h2>
+        <app-button className="btn2-default font-btn-SB">
+            <a routerLink="/productCategory/{{category[0]}}/6">See Product</a>
+        </app-button>
+    </div>
+</div>

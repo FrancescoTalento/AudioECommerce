@@ -1,0 +1,108 @@
+@use 'variables' as *;
+
+.category-product{
+    margin: auto;
+    position: relative;
+    background-color: $semi-white;
+
+    
+    flex: 1 1 223px;
+    max-width: 35rem;
+    
+    height: 16.5rem;
+    // min-width: 32.7rem;
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end ;
+    gap: 1.7rem;
+    padding-bottom: 2.2rem;
+    div{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+         &::after{
+            content: '';
+            position: absolute;
+            z-index: 10;
+            display: block;
+            width: 122px;
+            height: 18px;
+            background-color: black;
+            border-radius: 50%;    
+           
+
+            
+            transform: translateY(-250%); 
+            filter: blur(20px);
+            
+        }
+        
+    }
+
+    @media screen and (min-width: 1440px) {
+        max-height: 20.5rem;
+        gap: 1.5rem;
+        padding-bottom: 3rem;
+        margin: 0px;
+        // min-width: 35rem;
+    }
+    @media screen and (min-width: 768px){
+        // min-width: 22.3rem;
+        
+    }
+
+    h6{
+        color: $full-black;
+        text-transform: uppercase;
+        @media screen and (min-width:1440px) {
+            font-size: 1.5rem;
+            letter-spacing: 0.107rem;
+        }
+    }
+    a{
+        text-decoration: none;
+        cursor: pointer;
+        position: relative;
+        color: $full-black;
+        opacity: 50%;
+        text-transform: uppercase;
+        font-size: 1.3rem;
+        letter-spacing: 0.1rem;
+        font-weight: bold;
+       
+        transition: all 0.3s ease-in-out;
+
+        &:hover{
+            opacity: 100%;
+            color: $dark-orange;
+        }
+        &::before{
+            right: -1.3rem;
+            position: absolute;
+            content: "";
+            display: block;
+
+            background-image: url(/assets/product/generic/littleSetaD.svg);
+            background-size: contain;
+            background-repeat: no-repeat;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 0.5rem;
+            height: 1rem;
+        }
+    }
+    img{
+        top: -5.2rem;
+        position: absolute;
+
+        @media screen and (min-width:1440px) {
+            top: -8rem;
+        }
+
+       
+    }
+}
+

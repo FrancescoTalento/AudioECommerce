@@ -1,0 +1,56 @@
+@use 'variables' as *;
+
+.menu-container{
+  
+    position: relative;
+    
+}
+input{
+    position: relative;
+    width: 30px;
+    height: 30px;
+    opacity:  0 ;
+    z-index: 10;
+    cursor: pointer;
+}
+img{
+    position: absolute;
+    z-index: 1;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%,-50%);
+
+    width: 3.5rem;
+    height: 3.5rem;
+
+    
+
+}
+
+.menu-links{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+
+::ng-deep app-products-category.menu {
+  transition: all 0.8s ease-in-out;
+  position: absolute;
+  z-index: 10;
+  top: 10rem;
+  left: -100%;
+  width: 100vw;
+  flex-grow: 1;
+  background-color: $full-white;
+  
+  @media screen and (max-width:668px) {
+    flex-direction: column;
+  }
+
+}
+::ng-deep app-products-category.menu-open {
+  left: 0;
+}
+

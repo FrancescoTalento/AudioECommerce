@@ -1,0 +1,15 @@
+<div class="container">
+    <div class="container-img">
+        @if(screen.isMobile()){
+            <img [src]="simplifiedProduct.imgContainer[0].url" alt="">
+        }@else if (screen.isTablet() || screen.isDesktop()) {
+            <img [src]="simplifiedProduct.imgContainer[1].url" alt="">
+        }
+    </div>
+    <div class="container-txt">
+        <h3>{{simplifiedProduct.name}}</h3>
+        <app-button className="font-btn-SB btn1-default">
+            <a routerLink="/productCategory/{{simplifiedProduct.category}}/{{simplifiedProduct.id}}">See Product</a>
+        </app-button>
+    </div>
+</div>

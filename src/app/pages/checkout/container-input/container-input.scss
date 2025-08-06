@@ -1,0 +1,33 @@
+@use 'variables' as *;
+
+.container{
+    display: flex;
+    flex-direction: column;
+    
+    h2{
+        margin-bottom: 1.7rem;
+        font-weight: bold;       
+        font-size: 12px;
+        line-height: normal;     
+        letter-spacing: -0.21px;
+        color: $full-black;
+    }
+
+    @media screen and (min-width:768px){
+        flex-direction: row;
+        justify-content: space-between;
+        max-width: 61rem;
+    }
+}
+
+.container-inputs{
+    display: flex;
+    flex-direction: column;
+    gap: 1.6rem;
+    width: 100%;
+
+    max-width: 28rem;
+    @media screen and (min-width:768px){
+        width: 30.9rem;
+    }
+}

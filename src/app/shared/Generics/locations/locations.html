@@ -1,0 +1,8 @@
+<div class="container">
+    @for (locationInfo of simpleLocationArr; track locationInfo.title){
+        <app-location-item 
+            [imgSrc]="locationInfo.img"
+            [title]="locationInfo.title"
+        />
+    }
+</div>

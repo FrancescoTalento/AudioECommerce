@@ -1,0 +1,72 @@
+@use 'variables' as *;
+
+
+.container-radio{
+    flex-grow: 0.5;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+
+    gap: 0.8rem;
+    
+    width: 28rem;
+    height: 5.6rem;
+    border-radius: 10px;
+    border: 1px solid #CFCFCF;
+    display: flex;
+    padding-left: 1.6rem;
+
+    @media screen and (min-width:768px){
+        width: 30.9rem;
+    }
+
+    
+
+    label{     
+        font-weight: 700;
+        font-size: 14px;
+        line-height: normal;
+        letter-spacing: -0.25px;
+        color: $full-black;
+    }
+}
+.container-input{
+    flex-grow: 0.5;
+    display: flex;
+    flex-direction:column;
+    
+    gap:0.9rem;
+
+    label{
+        font-weight: 700; 
+        font-size: 12px;
+        line-height: normal;
+        letter-spacing: -0.21px;
+        color: $full-black;
+    }
+    input[type="text"],
+    input[type="email"],
+    input[type="tel"],
+    input[type="number"],
+    input[type="password"] {
+        width: 28rem;
+        height: 5.6rem;
+        border-radius: 10px;
+        border: 1px solid #CFCFCF;
+        display: flex;
+        padding-left: 2.4rem;
+
+        @media screen and (min-width:768px){
+            width: 30.9rem;
+        }
+
+    &::placeholder {
+        font-weight: 700;
+        font-size: 14px;
+        line-height: normal;
+        letter-spacing: -0.25px;
+        color: $full-black;
+        opacity: 0.4;
+    }
+    }
+}

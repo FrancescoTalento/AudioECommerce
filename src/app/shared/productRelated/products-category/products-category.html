@@ -1,0 +1,6 @@
+<div class="categories-container">
+    @for (category of categories; track category.id) {
+        <app-products-category-item [productCategoryObj]="category"/>
+    }
+</div>
+    

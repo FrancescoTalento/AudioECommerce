@@ -1,0 +1,29 @@
+<main>
+    @if(screenService.isMobile()){
+        <app-container-red
+            [paragrafo]="contactParagrapth"
+            [title]="contactTitle"
+            [bgImgUrl]="bgImgContainer[0]"
+        >
+            <app-form-contact/>
+        </app-container-red>
+    }@else if (screenService.isTablet()) {
+        <app-container-red
+            [paragrafo]="contactParagrapth"
+            [title]="contactTitle"
+            [bgImgUrl]="bgImgContainer[1]"
+        >
+            <app-form-contact/>
+        </app-container-red>
+    }
+    @else {
+        <app-container-red
+            [paragrafo]="contactParagrapth"
+            [title]="contactTitle"
+            [bgImgUrl]="bgImgContainer[2]"
+        >
+            <app-form-contact/>
+        </app-container-red>
+    }
+    <app-locations/>
+</main>

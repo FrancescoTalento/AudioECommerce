@@ -1,0 +1,93 @@
+<!-- <app-navbar/>
+<footer>
+    <app-bottom-content/>
+    <app-footer/>
+</footer> -->
+<div class="container-productCard">
+    @if(!screenService.isDesktop()){
+        @for (productCard of productsCards; track productCard.id) {
+            <app-product-card 
+            [overviewProductObj]="productCard"
+            [isNew]="productCard.newProduct"/>
+        }
+    }@else {
+        
+        @for (productCard of productsCards; track productCard.id; let i = $index) {
+            <app-product-card 
+            [overviewProductObj]="productCard"
+            [isNew]="productCard.newProduct"
+              [isReversed]="i % 2 !== 0"
+            />
+        }
+    }
+</div>
+<div class="container-categories">
+    <app-products-category/>
+</div>
+
+
+<!-- //xx99II
+    //mobile
+<img src="/public/assets/product/youMayAlsoLike/mbxx99I.png" alt="">
+<img src="/public/assets/product/youMayAlsoLike/mbxx59.png" alt="">
+<img src="/public/assets/product/youMayAlsoLike/mbzx9.png" alt="">
+
+    //desktop
+<img src="/public/assets/product/youMayAlsoLike/allxx99I.png" alt="">
+<img src="/public/assets/product/youMayAlsoLike/allxx59.png" alt="">
+<img src="/public/assets/product/youMayAlsoLike/allzx9.png" alt="">
+
+
+//xx99I
+    //mobile
+<img src="/public/assets/product/youMayAlsoLike/mbxx99II.png" alt="">
+<img src="/public/assets/product/youMayAlsoLike/mbxx59.png" alt="">
+<img src="/public/assets/product/youMayAlsoLike/mbzx9.png" alt="">
+    //desktop
+<img src="/public/assets/product/youMayAlsoLike/allxx99II.png" alt="">
+<img src="/public/assets/product/youMayAlsoLike/allxx59.png" alt="">
+<img src="/public/assets/product/youMayAlsoLike/allzx9.png" alt="">
+
+
+//xx59
+    //mobile
+<img src="/public/assets/product/youMayAlsoLike/mbxx99II.png" alt="">
+<img src="/public/assets/product/youMayAlsoLike/mbxx99I.png" alt="">
+<img src="/public/assets/product/youMayAlsoLike/mbzx9.png" alt="">
+    //desktop
+<img src="/public/assets/product/youMayAlsoLike/allxx99II.png" alt="">
+<img src="/public/assets/product/youMayAlsoLike/allxx99I.png" alt="">
+<img src="/public/assets/product/youMayAlsoLike/allzx9.png" alt="">
+
+
+//zx9
+    //mobile
+<img src="/public/assets/product/youMayAlsoLike/mbzx7.png" alt="">
+<img src="/public/assets/product/youMayAlsoLike/mbxx99I.png" alt="">
+<img src="/public/assets/product/youMayAlsoLike/mbxx59.png" alt="">
+    //desktop
+<img src="/public/assets/product/youMayAlsoLike/allzx7.png" alt="">
+<img src="/public/assets/product/youMayAlsoLike/allxx99I.png" alt="">
+<img src="/public/assets/product/youMayAlsoLike/allxx59.png" alt="">
+
+
+//zx7
+    //mobile
+<img src="/public/assets/product/youMayAlsoLike/mbzx9.png" alt="">
+<img src="/public/assets/product/youMayAlsoLike/mbxx99I.png" alt="">
+<img src="/public/assets/product/youMayAlsoLike/mbxx59.png" alt="">
+    //desktop
+<img src="/public/assets/product/youMayAlsoLike/allzx9.png" alt="">
+<img src="/public/assets/product/youMayAlsoLike/allxx99I.png" alt="">
+<img src="/public/assets/product/youMayAlsoLike/allxx59.png" alt="">
+
+
+//yx1
+    //mobile
+<img src="/public/assets/product/youMayAlsoLike/mbxx99I.png" alt="">
+<img src="/public/assets/product/youMayAlsoLike/mbxx59.png" alt="">
+<img src="/public/assets/product/youMayAlsoLike/mbzx9.png" alt="">
+    //desktop
+<img src="/public/assets/product/youMayAlsoLike/allxx99I.png" alt="">
+<img src="/public/assets/product/youMayAlsoLike/allxx59.png" alt="">
+<img src="/public/assets/product/youMayAlsoLike/allzx9.png" alt=""> -->

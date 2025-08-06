@@ -1,0 +1,29 @@
+<!-- <app-navbar/> -->
+<div class="container-navTxt">
+        <div>
+            <div class="container-txt">
+                <h5>New Product</h5>
+                <h2>XX99 Mark II
+                HeadphoneS</h2>
+                <p>Experience natural, lifelike audio and exceptional build quality made for the passionate music enthusiast.</p>
+                <app-button className="btn1-default font-btn-SB">
+                    <a routerLink="/productCategory/{{category[0]}}/1">See Product</a>
+                </app-button>
+            </div>
+            @if(screen.isDesktop()){
+                <!-- <div class="container-img"> -->
+                    <!-- <img src="/assets/home/dBigPhone.png" alt=""> -->
+                    <div><img src="/assets/home/browndHead.webp" alt=""></div>
+                <!-- </div> -->
+            }
+        </div>
+</div>
+
+<div class="categories-home">
+    <app-products-category/>
+</div>
+<main>
+    <app-speakerzx9/>
+    <app-speakerzx7/>
+    <app-earphoneyx1/>
+</main>

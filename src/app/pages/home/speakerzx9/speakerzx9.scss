@@ -1,0 +1,142 @@
+@use 'variables' as *;
+
+.container{
+  overflow: hidden;
+
+  background-color: $dark-orange;
+  max-height: 60rem;
+  max-width: 32.7rem;
+  margin: 0px 2.4rem;
+  margin: auto;
+  padding: 5.5rem 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  flex-direction: column;
+
+  border-radius: 10px;
+  a{
+    text-decoration: none;
+    color: $full-white;
+  }
+
+  @media screen and (min-width:768px){
+    max-height: 72rem;
+    max-width: 69rem;
+    flex-grow: 0.5;
+    margin: auto;
+    overflow: hidden;
+  }
+
+  @media screen and (min-width:1440px){
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: center;
+    padding-bottom: 0px;
+
+    max-width: 110rem;
+    gap: 14rem;
+    
+  }
+
+
+  img{
+    margin-bottom: 3.2rem;
+
+    @media screen and (min-width:768px){
+      margin-bottom: 6.4rem;
+    }
+    @media screen and (min-width:1440px){
+      margin-bottom: 0px;
+    }
+    }
+  h2{
+    font-weight: 700; /* Bold */
+    font-size: 36px;
+    line-height: 40px;
+    letter-spacing: 1.29px;
+    color: #FFFFFF;
+    text-align: center; 
+
+    @media screen and (min-width:768px){
+      font-size: 56px;
+      line-height: 58px;
+      letter-spacing: 2px;
+    }
+    @media screen and (min-width:1440px){
+      text-align: left;
+    }
+    
+  }
+  p{
+    font-weight: 500;            /* Medium */
+    font-size: 15px;
+    line-height: 25px;
+    letter-spacing: 0px;
+    color: rgba(255, 255, 255, 0.75);  /* Branco com 75% de opacidade */
+    text-align: center;    
+    margin: 2.4rem;   
+    max-width: 28rem; 
+
+      @media screen and (min-width:768px)
+      {
+        max-width: 350px;    
+        margin-bottom: 4rem;    
+      }
+       @media screen and (min-width:1440px){
+        text-align: left;
+        margin-left: 0px;
+       }
+  }
+
+  div{
+      @media screen and (min-width:1440px){
+        margin-bottom: 12.4rem; 
+        text-align: left;
+      }
+  }
+}
+
+
+.hero {
+  position: relative;
+  text-align: center;
+  overflow: hidden; 
+  border-radius: 1rem;
+}
+
+.circle {
+  position: absolute;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  left: 50%;
+  top: 30%;
+  transform: translate(-50%, -54%);
+  pointer-events: none;
+}
+
+.circle-1 {
+  width: 300px;
+  height: 300px;
+    @media screen and (min-width:768px){
+      width: 450px;
+      height: 450px;
+    }
+}
+
+.circle-2 {
+  width: 350px;
+  height: 350px;
+  @media screen and (min-width:768px){
+    width: 520px;
+    height: 520px;
+  }
+}
+
+.circle-3 {
+  width: 950px;
+  height: 950px;
+  @media screen and (min-width:768px){}
+}
+

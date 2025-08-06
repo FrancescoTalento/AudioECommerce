@@ -1,0 +1,61 @@
+@use 'variables' as *;
+
+
+a{
+    text-decoration: none;
+    color: white;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3.2rem;
+    
+    @media screen and (min-width:768px){
+        gap: 4rem;
+    }
+    @media screen and (min-width:1440px){
+        
+    }
+}
+
+.container-img{
+    width: 32.7rem;
+    height: 12rem;
+    background-color: $semi-white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+
+    @media screen and (min-width:768px){
+        width: 22.3rem;
+        height: 31.8rem;
+    }
+    @media screen and (min-width:1440px){
+        width: 35rem;
+        height: 31.8rem;
+    }
+
+    
+}
+
+.container-txt{
+    
+    @media screen and (min-width:768px){
+        
+    }
+    @media screen and (min-width:1440px){
+        
+    }
+    h3{
+        font-weight: 700; 
+        font-size: 24px;
+        line-height: normal;
+        letter-spacing: 1.71px;
+        color: $full-black;
+        margin-bottom: 3.2rem;
+        text-align: center;
+    }
+}

@@ -1,0 +1,23 @@
+<div class="hero">
+
+    <div class="circle circle-1"></div>
+    <div class="circle circle-2"></div>
+    <div class="circle circle-3"></div>
+
+    <div class="container">
+        @if(screen.isMobile()){
+            <img src="/assets/home/mobileSpeakerzx9.png" alt="">
+        }@else if (screen.isTablet()) {
+            <img src="/assets/home/tableSpeakerzx9.png" alt="">
+        }@else {
+            <img src="/assets/home/desktopSpeakerzx9.png" alt="">
+        }
+        <div>
+            <h2>ZX9 <br>SPEAKER</h2>
+            <p>Upgrade to premium speakers that are phenomenally built to deliver truly remarkable sound.</p>
+            <app-button className="btn3-default font-btn-SB">
+                <a routerLink="/productCategory/{{category[0]}}/4">See Product</a>
+            </app-button>
+        </div>
+    </div>
+</div>

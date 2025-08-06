@@ -1,0 +1,56 @@
+<div class="link-container">
+    <div>
+        <a routerLink="/productCategory/{{productInfo.category}}">Go Back</a>
+    </div>
+</div>
+<div class="container-product">
+        @if(screen.isMobile()){
+            <img [src]="productInfo.imgUrl[2].url" alt="">
+        }@else if (screen.isTablet()) {
+            <img [src]="productInfo.imgUrl[1].url" alt="">
+        }@else {
+            <img [src]="productInfo.imgUrl[0].url" alt="">
+        }
+        <div class="product-txt">
+            @if(productInfo.newProduct){
+            <h3>NEW PRODUCT</h3>
+        }
+            <h2>{{productInfo.name}} <br>{{productInfo.category}}</h2>
+            <p class="description">{{productInfo.description}}</p>
+            <p class="price"><strong>${{productInfo.price}}</strong></p>
+
+            <div class="container-buy">
+                <div class="container-amount">
+                    <button class="btn-menos" type="button">-</button>
+                    <p>1</p>
+                    <button class="btn-mais" type="button">+</button>
+                </div>
+                <app-button className="btn1-default font-btn-SB">Add to cart</app-button>
+            </div>
+        </div>
+</div>
+<div class="container-txt">
+    <div class="features">
+        <h2>Features</h2>
+        <p class="feature-p1">{{productInfo.features[0]}}</p>
+        <p>{{productInfo.features[1]}}</p>
+    </div>        
+    <div class="itens">
+        <h2>In the box</h2>
+        <div class="itens-box">
+            @for (item of productInfo.includedItens; track item.name) {
+                <div>
+                    <p class="amoutP">{{item.amout}}x</p>
+                    <p class="nameP">{{item.name}}</p>
+                </div>
+            }
+        </div>
+    </div>
+</div>
+<div class="container-img">
+        <div>
+            <img class="img1" [src]="productInfo.imgContainer[0]" alt="">
+            <img class="img2" [src]="productInfo.imgContainer[1]" alt="">
+        </div>
+        <img class="img3" [src]="productInfo.imgContainer[2]" alt="">
+</div>

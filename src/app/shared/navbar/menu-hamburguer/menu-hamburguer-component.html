@@ -1,0 +1,13 @@
+<div class="menu-container">
+    <input type="checkbox" (change)="toggleMenu($event)">
+    
+    @if(!isMenuOpen){
+        <img src="/assets/menu.svg" alt="">
+    }@else {
+        <img src="/assets/close.svg" alt="">
+    }
+</div>
+<!-- <div class="menu-links"> -->
+    <app-products-category [ngClass]="{ 'menu-open': isMenuOpen }" class="menu"/>
+<!-- </div> -->
+

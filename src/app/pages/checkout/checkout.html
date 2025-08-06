@@ -1,0 +1,39 @@
+
+<main>
+  <div class="link-container">
+      <div>
+          <a routerLink="url-antiga">Go Back</a>
+      </div>
+  </div>
+  
+  <form action="">
+      <h1>{{form.title}}</h1>
+      @for (fieldset of form.fieldSets; track fieldset.name) {
+          <fieldset>
+              <legend>{{fieldset.name}}</legend>
+              @if(!fieldset.container){
+                  <div class="input-group">
+                      @for (input of fieldset.inputs; track input.id) {
+                          <app-input-component [inputInfo]="input" />
+                      }
+                  </div>
+              }@else {
+                  <div class="container-group">
+                    <app-container-input [container]="fieldset.container"/>
+                      <!-- <h2>{{fieldset.container.containerName}}</h2>
+                      <div class="container-inputs">
+                          @for (input of fieldset.container.inputs; track input.label) {
+                              <app-input-component [inputInfo]="input"/>
+                          }
+                      </div> -->
+                  </div>
+                  <div class="input-group">
+                      @for (input of fieldset.inputs; track input.id) {
+                          <app-input-component [inputInfo]="input" />
+                      }
+                  </div>
+              }
+          </fieldset>
+      }
+  </form>
+</main>

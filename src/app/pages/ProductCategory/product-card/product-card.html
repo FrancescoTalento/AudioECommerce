@@ -1,0 +1,20 @@
+<div class="container"  [class.reverse]="isReversed">
+    @if(screenService.isMobile()){
+        <img [src]="overviewProductObj.imgUrl[2].url" alt="">
+    }@else if(screenService.isTablet()){
+        <img [src]="overviewProductObj.imgUrl[1].url" alt="">
+    }
+    @else {
+        <img [src]="overviewProductObj.imgUrl[0].url" alt="">
+    }
+    <div class="container-txt">
+        @if(isNew){
+            <h3>NEW PRODUCT</h3>
+        }
+        <h2>{{overviewProductObj.name}}<br>{{overviewProductObj.category}}</h2>
+        <p>{{overviewProductObj.description}}</p>
+        <app-button className="btn1-default font-btn-SB">
+            <a routerLink="/productCategory/{{overviewProductObj.category}}/{{overviewProductObj.id}}">See Product</a>
+        </app-button>
+    </div>
+</div>

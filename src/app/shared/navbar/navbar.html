@@ -1,0 +1,48 @@
+<div class="navbar">
+    @if(screen.isDesktop()){
+        <app-links-container>
+            <app-buy-icon/>
+        </app-links-container>
+    }@else if (screen.isTablet())
+    {
+        <div class="container-menu">
+            <app-menu-hamburguer-component/>
+            <img src="/assets/logo.png" alt="">
+        </div>
+        <div class="container-navlist">
+            <ul class="tablet-navlist">
+                <li><a routerLink="/home">Home</a></li> 
+                <li><a routerLink="/about">About</a></li>
+                <li><a routerLink="/contact">Contact</a></li>
+            </ul>
+            <app-buy-icon/>
+        </div>
+    }@else {
+        <div class="container-menu">
+            <app-menu-hamburguer-component/>
+            <img src="/assets/logo.png" alt="">
+        </div>
+        <app-buy-icon/>
+    }
+
+
+</div>
+<!-- <div class="container-navTxt">
+        <div>
+            <div class="container-txt">
+                <h5>New Product</h5>
+                <h2>XX99 Mark II
+                HeadphoneS</h2>
+                <p>Experience natural, lifelike audio and exceptional build quality made for the passionate music enthusiast.</p>
+                <app-button className="btn1-default font-btn-SB">
+                    See Product
+                </app-button>
+            </div>
+            @if(screen.isDesktop()){
+                 <div class="container-img"> -->
+                    <!-- <img src="/assets/home/dBigPhone.png" alt=""> -->
+                <!-- </div>
+            }
+        </div>
+</div> -->
+

@@ -1,0 +1,216 @@
+@use 'variables' as *;
+
+main{
+    margin-bottom: 9.6rem;
+    @media screen and (min-width:1440px){
+        margin-bottom: 20rem;
+    }
+}
+
+.categories-home{
+    padding-bottom: 6rem;
+
+
+    @media screen and (min-width: 768px){
+        padding-top: 4.3rem;
+        padding-bottom: 3rem;
+    }
+    @media screen and (min-width:1440px){
+        padding-top: 9.2rem;
+        padding-bottom: 10rem;
+    }
+    
+}
+
+.container-navTxt{
+    
+    border-top: 1px solid rgba(255, 255, 255, 0.5);
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+
+
+    background-image: url(/assets/home/mobileBigPhone.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: bottom;
+
+    
+    height: 51rem;
+    // background-color: $full-black;
+    background-color: $oil-blue;
+
+    a{
+        color: $full-white;
+        text-decoration: none;
+    }
+
+
+    @media screen and (min-width:668px) {
+        background-image: url(/assets/home/bigPhone.png);
+        background-size: cover;
+        height: 63.6rem;
+    }
+    @media screen and (min-width: 1440px) {
+        background-image: none;
+        // background-color: rgba(0, 0, 0, 0.93);
+        background-color:$oil-blue;
+        height: 72.9rem;
+
+        align-items: center;
+        gap: 20rem;
+        
+        margin-top: 0px;
+        border-top: 0px
+        
+        div{
+            display: block;
+
+        }
+        img{
+            max-width: 71rem;
+            max-height: 73rem;
+        }
+        border: none;
+        
+    }
+    & > div{
+        flex-grow: 0.2;
+        display: flex;
+        justify-content: center;
+        align-items: flex-start;
+        @media screen and (min-width: 1440px) {
+            border-top: 1px solid rgba(255, 255, 255, 0.5);
+            align-items: center;
+            gap: 20rem;
+            
+        }
+    }
+
+    h5{
+        color: $full-white;
+        opacity: 50%;
+        text-transform: uppercase;
+        font-family: 'Manrope', sans-serif;
+        font-weight: 400;
+        font-size: 1.4rem;
+        line-height: normal;
+        letter-spacing: 10px;
+        text-align: center;          
+        vertical-align: middle; 
+        margin-bottom: 1.6rem; 
+
+        @media screen and (min-width: 1440px) {
+            text-align: left;
+        }
+    }
+    h2{
+        text-transform: uppercase;
+
+        font-family: 'Manrope', sans-serif;
+        font-weight: 700;            
+        font-size: 3.6rem;
+        line-height: 4.0rem;
+        letter-spacing: 1.29px;
+        text-align: center;          
+        vertical-align: middle;      
+        color: $full-white;
+        margin-bottom: 2.4rem;
+
+        @media screen and (min-width:668px) {
+            font-size: 5.6rem;
+            line-height: 5.8rem;
+            
+        }
+        @media screen and (min-width: 1440px) {
+            text-align: left;
+        }
+    }
+    p{
+        font-family: 'Manrope', sans-serif;
+        font-weight: 500;           /* Medium */
+        font-size: 1.5rem;
+        line-height: 2.5rem;
+        letter-spacing: 0px;
+        text-align: center;
+        vertical-align: middle;
+        letter-spacing: 0.5px;
+        color: $full-white;
+        opacity: 75%;
+        margin-bottom: 2.8rem;
+
+        @media screen and (min-width: 1440px) {
+            text-align: left;
+        }
+    }
+}
+
+.container-txt{
+    
+    margin-top: 10.8rem;
+    max-width: 32.8rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    @media screen and (min-width: 668px) {
+        max-width: 38rem;
+        margin-top: 12.6rem;
+        
+    }
+    @media screen and (min-width:1440px) {
+        margin-top: 0;
+        text-align: left;
+        
+        align-items: flex-start;
+    }
+
+}
+
+.container-img{
+    
+    
+    img{
+        width: 200px;
+    }
+}
+main{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 2.4rem;
+    overflow: hidden;
+
+
+    @media screen and (min-width:768px) {
+        gap: 3.2rem;
+    }
+    @media screen and (min-width:1440px) {
+        gap: 4.8rem;
+    }
+}
+
+footer{
+    margin-top: 12rem;
+    @media screen and (min-width:768px){
+        margin-top: 9.6rem;
+    }
+    @media screen and (min-width:1440px){
+        margin-top: 20rem;
+    }
+}
+
+
+::ng-deep app-links-container{
+    @media screen and (min-width:1440px) {
+        border-bottom: 1px solid rgba(255, 255, 255, 0.5);    
+    }
+}
+
+// ::ng-deep app-products-category.home{
+    
+// }
+

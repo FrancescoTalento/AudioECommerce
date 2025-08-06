@@ -1,0 +1,76 @@
+@use 'variables' as *;
+
+.container{
+    display: flex;
+    flex-direction: column;
+    @media screen and (min-width:1440px) {
+        padding-top: 5.5rem;
+    }
+
+    form{
+        display: flex;
+        flex-direction: column;
+        gap: 2.5rem;
+        margin-top: 4.8rem;
+       
+        @media screen and (min-width:768px){
+            padding-top: 4rem;
+        }
+        @media screen and (min-width:768px){
+            margin-top: 0px;
+            
+        }
+
+        textarea,input{
+            border: none;
+            background: none;
+            border-bottom: 1px solid $full-white;
+            
+            &::placeholder{
+                font-family: $font-2;
+                font-weight: 500;         
+                font-size: 15px;
+                line-height: 26px;
+                letter-spacing: 0px;
+                color: $full-white;
+                opacity: 0.5;
+            }
+        }
+
+        textarea{
+
+            height: 8rem;
+            margin-bottom: 4rem;
+            &::placeholder{
+                
+            }
+        }
+
+        input{
+            width: 33rem;
+            padding-bottom: 1.1rem;
+            min-height: 4rem;
+
+            @media screen and (min-width:768px){
+                width: 57.3rem;
+            }
+            @media screen and (min-width:1440px){
+                width: 38rem;
+            }
+        }
+    }
+}
+
+
+
+.container-btn{
+    display: flex;
+    justify-content: center;
+
+    @media screen and (min-width:768px){
+        justify-content: flex-end;
+    }
+    @media screen and (min-width:1440px){
+        
+    }
+}   

@@ -1,0 +1,118 @@
+<main>
+    @if(screen.isMobile()){
+        <div>
+            <app-container-red 
+            className="reverse"
+            [bgImgUrl]="content1.bgImgContainer[0]"
+            [paragrafo]="content1.text"
+            [title]="content1.title"
+            >
+                <img src="/assets/about/aboutImgMb.png" alt="">
+            </app-container-red>
+        </div>
+        <div>
+            <app-container-about 
+                [imgUrl]="content2.imgUrl[0]"
+                [bgImgUrl]="content2.bgImgContainer[0]"
+                [p1]="content2.p1"
+                [p2]="content2.p2"
+                [title]="content2.title"
+            ></app-container-about>
+
+        </div>
+        
+        <app-locations />
+        
+        <div>
+            <app-container-about 
+            [imgUrl]="content3.imgUrl[0]"
+            [bgImgUrl]="content3.bgImgContainer[0]"
+            [p1]="content3.p1"
+            [p2]="content3.p2"
+            [title]="content3.title"
+            />
+        </div>
+       
+       
+        <div>
+            <app-bottom-about />
+        </div>
+    }@else if(screen.isTablet()){
+        <div>
+            <app-container-red 
+            className="reverse"
+            [bgImgUrl]="content1.bgImgContainer[1]"
+            [paragrafo]="content1.text"
+            [title]="content1.title"
+            > 
+                <img src="/assets/about/aboutImgTablet.png" alt="">
+            </app-container-red>
+        </div>
+        <div>
+            <app-container-about 
+                [imgUrl]="content2.imgUrl[1]"
+                [bgImgUrl]="content2.bgImgContainer[1]"
+                [p1]="content2.p1"
+                [p2]="content2.p2"
+                [title]="content2.title"
+            />
+        </div>
+        
+        <app-locations />
+        
+        <div>
+            <app-container-about 
+            [imgUrl]="content3.imgUrl[1]"
+            [bgImgUrl]="content3.bgImgContainer[1]"
+            [p1]="content3.p1"
+            [p2]="content3.p2"
+            [title]="content3.title"
+            />
+        </div>
+        
+        
+        <div>
+            <app-bottom-about />
+        </div>
+    }@else {
+        <div>
+            <app-container-red 
+            [bgImgUrl]="content1.bgImgContainer[2]"
+            [paragrafo]="content1.text"
+            [title]="content1.title"
+            > 
+                <img src="/assets/about/aboutImgDesk.jpg" alt="">
+            </app-container-red>
+        </div>
+        <div>
+            <app-container-about 
+                [imgUrl]="content2.imgUrl[2]"
+                [bgImgUrl]="content2.bgImgContainer[2]"
+                [p1]="content2.p1"
+                [p2]="content2.p2"
+                [title]="content2.title"
+            />
+        </div>
+        
+        <app-locations />
+        
+        <div>
+            <app-container-about 
+            [imgUrl]="content3.imgUrl[2]"
+            [bgImgUrl]="content3.bgImgContainer[2]"
+            [p1]="content3.p1"
+            [p2]="content3.p2"
+            [title]="content3.title"
+            className="reverse"
+            />
+        </div>
+        
+
+        <div>
+            <app-bottom-about />
+        </div>
+    }
+</main>
+
+
+

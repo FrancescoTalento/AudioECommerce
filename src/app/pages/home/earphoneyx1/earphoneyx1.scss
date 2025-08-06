@@ -1,0 +1,82 @@
+@use 'variables' as *;
+
+.container{
+    
+    display: flex;
+    flex-direction: column;
+    gap: 2.4rem;
+    @media screen and (min-width:768px){
+        flex-direction: row;
+        gap: 1.1rem;
+    }
+    @media screen and (min-width:1440px){
+        gap: 3rem;
+    }
+
+    a{
+        text-decoration: none;
+        
+    }
+    
+  
+
+    .container-img{
+        margin: auto;
+        @media screen and (min-width:768px)
+        {
+            margin: 0px;
+            margin-left: auto;            
+        }
+        @media screen and (min-width:1440px){}
+    }
+
+    .container-txt{
+        width: 32.7rem;
+        height: 20rem;
+        border-radius: 10px;
+        background-color: $semi-white;
+        margin: auto;
+        padding: 4.1rem 0px 4.1rem 2.4rem;
+
+        h2{
+            text-align: left;
+            font-weight: 700;            /* Bold */
+            font-size: 28px;
+            line-height: normal;         /* Equivalente ao "Auto" do Figma */
+            letter-spacing: 2px;
+            color: $full-black;
+            opacity: 1;
+            margin-bottom: 3.2rem;
+        }
+
+        @media screen and (min-width:768px)
+        {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+
+            margin: 0px;     
+            padding-left: 4.1rem;
+            width: 33.9rem;
+            height: 32rem;       
+            margin-right: auto;
+        }
+        @media screen and (min-width:1440px){
+            padding-left: 9.5rem;
+            width: 54rem;
+        }
+    }
+}
+
+::ng-deep app-button{
+    a{
+        color: $full-black  ;
+        text-decoration: none;
+    }
+    &:hover{
+        a{
+            color: $full-white!important;
+            text-decoration: none;
+        }
+    }
+}
